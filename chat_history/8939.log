@@ -1,0 +1,22 @@
+SERVER: u6 has joined.
+SERVER: u1 has joined.
+u1: hi
+u1: hello
+SERVER: u6 has left.
+SERVER: u6 has joined.
+SERVER: u6 has left.
+SERVER: u1 has left.
+SERVER: u1 has joined.
+u1: hello
+u1: hi this is amessage
+SERVER: u6 has joined.
+SERVER: u6 has left.
+SERVER: u1 has left.
+SERVER: u1 has joined.
+u1: hello
+SERVER: u6 has joined.
+u6: hi bro
+SERVER: u6 has left.
+SERVER: u6 has joined.
+SERVER: u6 has left.
+SERVER: u1 has left.

@@ -1,0 +1,8 @@
+com\chat\ChatController$RoomRequest.class
+com\chat\ChatWebSocketHandler.class
+com\chat\ChatController$AuthRequest.class
+com\chat\ChatApplication.class
+com\chat\ChatController$CreateRoomRequest.class
+com\chat\ChatController.class
+com\chat\WebSocketConfig.class
+com\chat\ChatService.class
